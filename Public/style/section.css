@@ -1,0 +1,296 @@
+/*--------- Section-1-------------*/
+.introduction-container {
+  position: relative;
+  width: 85%; /* Only works when element has a defined width */
+  margin: auto;
+  padding-top: 100px;
+}
+.back p {
+  position: absolute;
+  top: 90px;
+  left: 0;
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: rgb(1, 65, 100);
+}
+.fa-arrow-left {
+  font-size: 2rem;
+}
+.int-body {
+  margin-top: 100px;
+}
+.int-body h1 {
+  font-size: 8rem;
+  font-weight: 700;
+  color: rgb(2, 32, 47);
+}
+.int-body p {
+  margin-top: 35px;
+  font-size: 2.1rem;
+  font-weight: 330;
+  line-height: 32px;
+  margin-bottom: 150px;
+}
+/*--------- Section-2-------------*/
+.semester-container {
+  background-color: rgb(0, 32, 43);
+  width: 100%;
+  margin: auto;
+  padding-top: 150px;
+}
+.semester-double-container {
+  position: relative;
+  width: 85%; /* Only works when element has a defined width */
+  margin: auto;
+}
+.semester-grid {
+  display: grid;
+  grid-template-columns: 860px 1fr;
+}
+.semester-container h1 {
+  color: white;
+  font-size: 8rem;
+  font-weight: 700;
+  margin-bottom: 60px;
+}
+.semester-body {
+  display: inline-block;
+}
+.semester-body h2 {
+  color: rgb(61, 145, 127);
+  font-size: 5rem;
+  font-weight: 500;
+}
+.semester-body p {
+  color: white;
+  font-size: 2.2rem;
+  font-weight: 330;
+}
+.semester-icon img {
+  margin-left: 90px;
+  height: 330px;
+}
+.footer-semester p {
+  margin-top: 60px;
+  color: white;
+  text-align: center;
+  font-size: 1.5rem;
+  font-style: italic;
+  line-height: 19px;
+  font-weight: 300;
+  padding: 0 15px 150px;
+}
+/*--------- Section-3-------------*/
+.prospect-continaer {
+  width: 85%;
+  margin: auto;
+  padding-top: 65px;
+}
+.prospect-continaer h1 {
+  font-size: 8rem;
+  font-weight: 700;
+  margin-bottom: 100px;
+}
+.prospect-grid {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  column-gap: 50px;
+}
+.prospect-img img {
+  height: 270px;
+  margin-bottom: 110px;
+}
+.prospect-text h3 {
+  font-size: 2.8rem;
+  font-weight: 400;
+  margin-left: 10px;
+  margin-top: 10px;
+}
+.prospect-text p {
+  margin-left: 10px;
+  font-size: 1.5rem;
+  margin-top: 5px;
+}
+.prospect-text ul li {
+  font-size: 2rem;
+  font-weight: 350;
+  line-height: 32px;
+  margin-top: 5px;
+}
+/*--------- Section-4-------------*/
+.evalution-container {
+  background-color: rgb(0, 32, 43);
+  width: 100%;
+  margin: auto;
+  padding-top: 150px;
+}
+.evalution-double-container {
+  position: relative;
+  width: 85%; /* Only works when element has a defined width */
+  margin: auto;
+}
+.evalution-double-container h1 {
+  color: white;
+  font-size: 8rem;
+  font-weight: 700;
+  margin-bottom: 60px;
+}
+.evalution-double-container p {
+  color: white;
+  font-size: 1.9rem;
+  font-weight: 330;
+  line-height: 32px;
+  margin-bottom: 45px;
+}
+.table-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 150px;
+}
+.table-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-container thead tr {
+  border-top: 2px solid #a7a7a7;
+  border-bottom: 2px solid #a7a7a7;
+}
+
+.table-container th {
+  padding: 20px;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 500;
+  color: #3dd9a7;
+  letter-spacing: 0.05em;
+}
+
+.table-container td {
+  padding: 20px;
+  text-align: center;
+  color: #ffffff;
+  font-size: 1.9rem;
+  font-weight: 400;
+}
+
+.table-container tbody tr {
+  border-bottom: 1px solid transparent;
+}
+
+/* Column widths */
+th,
+td {
+  width: 33.33%;
+}
+
+/*--------- Section-5-------------*/
+.curriculum-continer {
+  background-color: rgb(0, 22, 29);
+  width: 100%;
+  margin: auto;
+  padding-top: 150px;
+}
+.curriculum-double-container {
+  position: relative;
+  width: 85%; /* Only works when element has a defined width */
+  margin: auto;
+}
+.curriculum-double-container h1 {
+  color: white;
+  font-size: 8rem;
+  font-weight: 700;
+  margin-bottom: 50px;
+  margin-left: 25px;
+}
+.curriculum-double-container p {
+  color: white;
+  font-size: 2rem;
+  font-weight: 350;
+  line-height: 32px;
+}
+#red-text {
+  color: rgb(209, 0, 0);
+  font-weight: 500;
+}
+.curriculum-navbar {
+  margin: 60px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.curriculum-navbar ul {
+  display: flex;
+  gap: 20px; /* Gap between <li> elements */
+  list-style: none;
+}
+.btn {
+  background-color: rgb(1, 65, 100);
+  color: white;
+  font-size: 1.6rem;
+  font-weight: 600;
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: none;
+}
+.title-curriculum {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.title-curriculum p {
+  font-weight: 600;
+  font-style: italic;
+  font-size: 1.8rem;
+  margin-right: 55px;
+}
+.curriculum-grid {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 40px;
+}
+.table-4years {
+  display: flex;
+}
+.table-4years table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 130px;
+  table-layout: fixed;
+}
+
+.table-4years thead tr {
+  border-top: 2px solid #dadada;
+  border-bottom: 2px solid #dadada;
+}
+.table-4years th {
+  padding: 20px;
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: #3dd9c2;
+  letter-spacing: 0.05em;
+}
+
+.table-4years td {
+  padding: 20px;
+  text-align: center;
+  color: #ffffff;
+  font-size: 1.9rem;
+  font-weight: 400;
+}
+.table-4years th:nth-child(1),
+.table-4years td:nth-child(1) {
+  width: 30%;
+  text-align: left;
+}
+.table-4years th:nth-child(2),
+.table-4years td:nth-child(2) {
+  width: 15%;
+}
+.table-4years th:nth-child(3),
+.table-4years td:nth-child(3) {
+  width: 40%;
+}
